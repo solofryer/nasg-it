@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 05: Python Mastery | NasG Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --py-yellow: #ffde57; --py-blue: #4584b6; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #020617; color: #94a3b8; scroll-behavior: smooth; }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+
+        /* Python Style Grid */
+        .py-bg {
+            background-image: linear-gradient(rgba(69, 132, 182, 0.05) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(69, 132, 182, 0.05) 1px, transparent 1px);
+            background-size: 50px 50px;
+        }
+
+        .video-active {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            border-radius: 3rem;
+            overflow: hidden;
+            border: 4px solid #1e293b;
+            box-shadow: 0 20px 80px rgba(69, 132, 182, 0.3);
+        }
+        .video-active iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+
+        .logic-card {
+            background: rgba(30, 41, 59, 0.4);
+            border-radius: 2rem;
+            padding: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: 0.3s;
+        }
+        .logic-card:hover { border-color: var(--py-yellow); transform: scale(1.02); }
+
+        .code-display {
+            background: #000;
+            padding: 2rem;
+            border-radius: 1.5rem;
+            border-left: 6px solid var(--py-blue);
+            color: #60a5fa;
+            font-size: 0.9rem;
+        }
+
+        .btn-finish {
+            background: linear-gradient(135deg, #4584b6 0%, #ffde57 100%);
+            color: #000;
+        }
+    </style>
+</head>
+<body class="py-bg">
+
+    <nav class="fixed top-0 w-full z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-900 py-5 px-10 flex justify-between items-center">
+        <a href="index.html" class="flex items-center gap-2">
+            <div class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center font-bold text-white italic">N</div>
+            <h1 class="text-2xl font-black italic tracking-tighter text-white">NASG<span class="text-yellow-500">.PY</span></h1>
+        </a>
+        <div class="flex gap-4">
+            <span class="bg-yellow-500/10 text-yellow-500 px-4 py-1 rounded-full text-[10px] font-black uppercase border border-yellow-500/20">Final Module</span>
+            <a href="https://wa.me/255714292708" class="text-green-500 text-xl"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto pt-32 pb-20 px-6 lg:flex gap-16">
+        
+        <div class="lg:w-2/3 space-y-12 animate__animated animate__fadeIn">
+            
+            <header class="space-y-4 text-left">
+                <p class="mono text-blue-400 text-xs font-bold uppercase tracking-widest">import nasg_academy as success</p>
+                <h1 class="text-5xl md:text-8xl font-black italic tracking-tighter text-white">Python <br> <span class="text-yellow-500">Automation.</span></h1>
+                <p class="text-slate-400 text-xl">Hili ndilo somo la mwisho ambalo linaunganisha kila kitu. Jifunze kuandika kodi zinazojiendesha zenyewe (Automation).</p>
+            </header>
+
+            <div class="video-active">
+                <iframe src="https://www.youtube.com/embed/rfscVS0vtbw?rel=0" title="Python Full Course" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+
+            <div class="space-y-16">
+                
+                <section class="space-y-6">
+                    <h2 class="text-3xl font-bold text-white italic flex items-center gap-4">
+                        <i class="fab fa-python text-blue-400"></i> 1. Why Python?
+                    </h2>
+                    <p>Python ni lugha maarufu zaidi duniani kwa sasa. Inatumiwa na NASA, Google, na Netflix. Uzuri wake ni kwamba inaandikwa kama lugha ya Kiingereza, hivyo ni rahisi sana kwa mwanafunzi wa NasG Academy kuelewa.</p>
+                </section>
+
+                <section class="space-y-8">
+                    <h2 class="text-3xl font-bold text-white italic flex items-center gap-4">
+                        <i class="fas fa-project-diagram text-yellow-500"></i> 2. The Logic Flow
+                    </h2>
+                    <p>Kabla ya kuandika kodi, lazima uelewe jinsi "Algorithm" inavyofanya kazi:</p>
+                    
+                    
+                    
+                    <div class="logic-card mt-6">
+                        <h4 class="text-white font-bold mb-4 uppercase text-xs tracking-widest">Mfano wa Algorithm ya NasG:</h4>
+                        <ol class="space-y-2 text-sm italic">
+                            <li>1. Anza (Start)</li>
+                            <li>2. Ingiza Password</li>
+                            <li>3. Je, Password ni Sahihi? (If/Else)</li>
+                            <li>4. Kama NDIO -> Fungua Website</li>
+                            <li>5. Kama HAPANA -> Kataa na Omba tena.</li>
+                        </ol>
+                    </div>
+                </section>
+
+                <section class="space-y-6">
+                    <h2 class="text-3xl font-bold text-white italic">3. Python Syntax</h2>
+                    <p>Hivi ndivyo kodi halisi ya Python inavyoonekana. Ni rahisi na fupi:</p>
+                    <div class="code-display mono">
+                        # Hii ni kodi ya NasG Academy <br>
+                        jina = "Mwanafunzi" <br>
+                        umri = 20 <br><br>
+                        if umri >= 18: <br>
+                        &nbsp;&nbsp;print(f"Karibu {jina}, wewe ni mtu mzima!") <br>
+                        else: <br>
+                        &nbsp;&nbsp;print("Bado mdogo, jifunze kwanza.")
+                    </div>
+                </section>
+
+                <section class="space-y-8 border-t border-slate-900 pt-10">
+                    <h3 class="text-2xl font-bold text-white italic">Future of IT with Python</h3>
+                    <p>Python sio kwa ajili ya kutengeneza program tu, inatumika kwenye Artificial Intelligence (AI) na Data Science. Ukimaliza somo hili, utakuwa na uwezo wa kutengeneza "Bots" ambazo zinaweza kufanya kazi zako za kila siku kiotomatiki.</p>
+                    <p>Nakushauri mwanafunzi, fanya mazoezi ya kuandika hizi kodi kwenye kompyuta yako. Hakuna mtaalamu wa IT aliyefanikiwa kwa kusoma tu, mafanikio yanakuja kwa kufanya vitendo (Practical).</p>
+                </section>
+
+                <div class="flex flex-col md:flex-row gap-6 pt-10 pb-20">
+                    <a href="lesson-4.html" class="flex-1 bg-slate-900 border border-slate-800 py-6 rounded-3xl flex items-center justify-center gap-4 font-black text-slate-400 hover:text-white transition">
+                        <i class="fas fa-chevron-left"></i> BACK: DATABASE
+                    </a>
+                    <a href="index.html" class="flex-1 btn-finish py-6 rounded-3xl flex items-center justify-center gap-4 font-black text-slate-950 italic tracking-widest transform hover:scale-105 transition shadow-2xl">
+                        GRADUATE & HOME <i class="fas fa-graduation-cap"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <aside class="lg:w-1/3 space-y-8 animate__animated animate__fadeInRight">
+            <div class="bg-slate-900/50 p-10 rounded-[3rem] border border-slate-800 sticky top-32">
+                <h4 class="text-xl font-bold mb-6 text-white italic">NasG Mentor</h4>
+                <div class="flex flex-col gap-4">
+                    <a href="tel:0617443803" class="w-full bg-slate-800 py-4 rounded-2xl flex items-center justify-center gap-3 font-bold text-xs hover:bg-slate-700 transition">
+                        <i class="fas fa-phone-alt text-blue-400"></i> CALL: 0617 443 803
+                    </a>
+                    <a href="https://wa.me/255714292708" class="w-full bg-green-600 py-4 rounded-2xl flex items-center justify-center gap-3 font-black text-xs text-white hover:bg-green-700 transition">
+                        <i class="fab fa-whatsapp text-lg"></i> WHATSAPP NASG
+                    </a>
+                </div>
+                
+                <div class="mt-10 p-6 bg-blue-600/5 rounded-2xl border border-blue-600/20">
+                    <p class="text-[10px] font-black uppercase tracking-widest text-blue-500 mb-2">Final Certification</p>
+                    <p class="text-xs italic leading-relaxed text-slate-400">Ukimaliza somo hili, wasiliana na NasG kupata mtihani wako wa mwisho na cheti cha utambuzi.</p>
+                </div>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer class="py-12 text-center border-t border-slate-950">
+        <p class="text-slate-700 text-[10px] font-black uppercase tracking-[0.5em] italic">Code is Poetry. Success is Logic. © NasG Academy 2026</p>
+    </footer>
+
+</body>
+</html>

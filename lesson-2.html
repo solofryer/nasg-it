@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 02: Web Development | NasG Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --web-orange: #f06529; --web-blue: #2965f1; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #020617; color: #cbd5e1; scroll-behavior: smooth; }
+        .code-font { font-family: 'Fira Code', monospace; }
+        
+        /* Web Architecture Grid */
+        .bg-pattern {
+            background-image: linear-gradient(rgba(37, 99, 235, 0.03) 2px, transparent 2px),
+                              linear-gradient(90deg, rgba(37, 99, 235, 0.03) 2px, transparent 2px);
+            background-size: 60px 60px;
+        }
+
+        .video-box {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            border-radius: 2.5rem;
+            overflow: hidden;
+            border: 2px solid rgba(255,255,255,0.1);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8);
+        }
+        .video-box iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+
+        .feature-card {
+            background: rgba(30, 41, 59, 0.5);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.4s ease;
+        }
+        .feature-card:hover { border-color: #3b82f6; transform: translateY(-5px); }
+
+        .syntax-highlight {
+            background: #0f172a;
+            border-radius: 1rem;
+            padding: 1.5rem;
+            border: 1px solid #1e293b;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-pattern overflow-x-hidden">
+
+    <nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-xl border-b border-slate-900 py-5 px-10 flex justify-between items-center">
+        <a href="index.html" class="flex items-center gap-2 group">
+            <div class="w-8 h-8 bg-blue-600 rounded flex items-center justify-center font-bold text-white italic">N</div>
+            <span class="font-black tracking-tighter text-xl">NASG<span class="text-blue-500">.IT</span></span>
+        </a>
+        <div class="flex items-center gap-6">
+            <a href="https://wa.me/255714292708" class="text-green-500 hover:text-green-400 transition"><i class="fab fa-whatsapp text-2xl"></i></a>
+            <span class="bg-slate-900 px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest border border-slate-800">Module 02 / WEB</span>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto pt-32 pb-20 px-6 lg:flex gap-16">
+        
+        <div class="lg:w-2/3 space-y-12 animate__animated animate__fadeInLeft">
+            
+            <header class="space-y-4">
+                <h1 class="text-5xl md:text-7xl font-black italic tracking-tighter text-white">Coding the <br> <span class="text-blue-600">Modern Web.</span></h1>
+                <p class="text-slate-400 text-lg md:text-xl font-medium">Kila unachokiona kwenye browser yako kimeundwa na lugha hizi tatu: HTML, CSS, na JavaScript.</p>
+            </header>
+
+            <div class="video-box">
+                <iframe src="https://www.youtube.com/embed/mU6anWqZJcc?rel=0" title="Web Development Tutorial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+
+            <div class="space-y-10">
+                <section class="space-y-6">
+                    <h2 class="text-3xl font-bold text-white italic">1. The Holy Trinity of Web</h2>
+                    <p>Web development is split into **Frontend** (what users see) and **Backend** (what powers the site). For this lesson, we focus on the Frontend basics:</p>
+                    
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="feature-card p-6 rounded-3xl">
+                            <i class="fab fa-html5 text-4xl text-orange-500 mb-4"></i>
+                            <h4 class="font-bold text-white">HTML</h4>
+                            <p class="text-xs text-slate-400">The structure (The bones of the website).</p>
+                        </div>
+                        <div class="feature-card p-6 rounded-3xl">
+                            <i class="fab fa-css3-alt text-4xl text-blue-500 mb-4"></i>
+                            <h4 class="font-bold text-white">CSS</h4>
+                            <p class="text-xs text-slate-400">The design (Skin, colors, and layout).</p>
+                        </div>
+                        <div class="feature-card p-6 rounded-3xl">
+                            <i class="fab fa-js text-4xl text-yellow-500 mb-4"></i>
+                            <h4 class="font-bold text-white">JavaScript</h4>
+                            <p class="text-xs text-slate-400">The logic (Brain and interactivity).</p>
+                        </div>
+                    </div>
+                </section>
+
+                
+
+                <section class="space-y-6">
+                    <h2 class="text-3xl font-bold text-white italic">2. Understanding HTML Tags</h2>
+                    <p>HTML uses tags to tell the browser what kind of content to display. A tag is usually wrapped in angle brackets.</p>
+                    <div class="syntax-highlight code-font text-sm">
+                        &lt;h1&gt;This is a Heading&lt;/h1&gt;<br>
+                        &lt;p&gt;This is a paragraph of text.&lt;/p&gt;<br>
+                        &lt;button&gt;Click Me!&lt;/button&gt;
+                    </div>
+                </section>
+
+                <section class="space-y-6">
+                    <h2 class="text-3xl font-bold text-white italic">3. Responsive Design (Simu vs Computer)</h2>
+                    <p>Katika dunia ya sasa, zaidi ya 60% ya watu wanatumia simu kufungua website. Hivyo, ni lazima website yako iwe **Responsive**. Hapa ndipo tunatumia mifumo kama **CSS Grid** au **Flexbox** kuhakikisha website inajipanga vizuri kwenye screen yoyote.</p>
+                    <p class="bg-blue-600/10 p-6 rounded-2xl border-l-4 border-blue-600 text-slate-300 italic">
+                        "NasG Tip: Unapoanza kujifunza kodi, usikariri. Elewa jinsi kila tag inavyofanya kazi, kisha tumia 'Google' au 'Documentation' kupata marejeo unapotengeneza project yako."
+                    </p>
+                </section>
+
+                <div class="flex flex-col sm:flex-row gap-6 pt-16 border-t border-slate-900">
+                    <a href="lesson-1.html" class="flex-1 flex items-center justify-center gap-4 bg-slate-900 border border-slate-800 py-6 rounded-[2rem] font-black text-slate-400 hover:text-white hover:bg-slate-800 transition shadow-xl">
+                        <i class="fas fa-arrow-left"></i> LESSON 01: IT BASICS
+                    </a>
+                    <a href="lesson-3.html" class="flex-1 flex items-center justify-center gap-4 bg-blue-600 py-6 rounded-[2rem] font-black text-white hover:bg-blue-700 transition transform hover:scale-105 shadow-2xl shadow-blue-600/40 italic">
+                        NEXT: JAVASCRIPT LOGIC <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <aside class="lg:w-1/3 space-y-10 animate__animated animate__fadeInRight">
+            <div class="bg-slate-900/80 p-10 rounded-[3rem] border border-slate-800 sticky top-32">
+                <h4 class="text-xl font-black italic mb-6">Learning Path</h4>
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center text-[10px] text-white mt-1"><i class="fas fa-check"></i></div>
+                        <div>
+                            <p class="font-bold text-sm text-white">IT Fundamentals</p>
+                            <p class="text-[10px] text-slate-500 uppercase">Completed</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-6 h-6 bg-blue-600 rounded-full flex items-center justify-center text-[10px] text-white mt-1 animate-pulse"><i class="fas fa-play"></i></div>
+                        <div>
+                            <p class="font-bold text-sm text-blue-500">Web Development</p>
+                            <p class="text-[10px] text-slate-400 uppercase italic">In Progress...</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4 opacity-30">
+                        <div class="w-6 h-6 bg-slate-800 rounded-full flex items-center justify-center text-[10px] text-white mt-1">3</div>
+                        <div>
+                            <p class="font-bold text-sm">Networking Basics</p>
+                            <p class="text-[10px] text-slate-500 uppercase">Locked</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 pt-10 border-t border-slate-800 space-y-4">
+                    <p class="text-xs font-bold text-slate-500 italic">Mwalimu NasG Yupo Online</p>
+                    <a href="https://wa.me/255714292708" class="block bg-green-600 py-4 rounded-2xl text-center font-black text-xs hover:bg-green-700 transition">
+                        <i class="fab fa-whatsapp mr-2"></i> ULIZA SWALI LA KODI
+                    </a>
+                    <a href="tel:0617443803" class="block bg-slate-800 py-4 rounded-2xl text-center font-black text-xs hover:bg-slate-700 transition">
+                        <i class="fas fa-phone mr-2"></i> MSAADA WA HARAKA
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer class="py-16 text-center border-t border-slate-950">
+        <p class="text-slate-600 text-[10px] font-black uppercase tracking-[0.5em]">Education Powered by NasG IT Academy 2026</p>
+    </footer>
+
+</body>
+</html>

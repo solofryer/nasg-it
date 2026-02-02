@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NasG Academy | Excellence in IT Innovation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --accent: #3b82f6; --bg: #020617; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--bg); color: #94a3b8; scroll-behavior: smooth; }
+        .heading-font { font-family: 'Space Grotesk', sans-serif; }
+
+        /* Background Grid Lines (Kama za kurasa za mbele) */
+        .bg-lines {
+            background-image: linear-gradient(rgba(59, 130, 246, 0.05) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+            background-size: 45px 45px;
+        }
+
+        /* Animated Marquee */
+        .marquee {
+            background: linear-gradient(90deg, #1e40af, #3b82f6, #1e40af);
+            overflow: hidden;
+            white-space: nowrap;
+            padding: 10px 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+        }
+        .marquee-content {
+            display: inline-block;
+            animation: scroll 35s linear infinite;
+            font-weight: 800;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            color: white;
+            letter-spacing: 2px;
+        }
+        @keyframes scroll { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+
+        /* Premium Buttons (Kama za lesson pages) */
+        .btn-start {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            box-shadow: 0 15px 35px -5px rgba(37, 99, 235, 0.4);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            color: white;
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: 1px;
+        }
+        .btn-start:hover { transform: scale(1.08) translateY(-5px); box-shadow: 0 25px 45px -10px rgba(37, 99, 235, 0.6); }
+
+        .glass-card {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-lines overflow-x-hidden">
+
+    <div class="marquee">
+        <div class="marquee-content">
+            🚀 Karibu NasG IT Academy 2026 • Jifunze Programing, Networking, na Cyber Security kwa Kiswahili • WhatsApp: +255 714 292 708 • Call: +255 617 443 803 • Nafasi za Masomo zipo wazi sasa! 🚀
+        </div>
+    </div>
+
+    <nav class="fixed top-10 w-full z-50 bg-slate-950/80 backdrop-blur-xl border-b border-slate-900 px-8 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center font-black text-white italic">N</div>
+                <h1 class="text-2xl font-black italic tracking-tighter text-white">NASG<span class="text-blue-500">.IT</span></h1>
+            </div>
+            <div class="hidden lg:flex gap-10 text-[10px] font-bold uppercase tracking-[0.3em]">
+                <a href="#home" class="hover:text-blue-500 transition text-white">Nyumbani</a>
+                <a href="#about" class="hover:text-blue-500 transition">Kuhusu Sisi</a>
+                <a href="#courses" class="hover:text-blue-500 transition">Masomo</a>
+                <a href="#contact" class="hover:text-blue-500 transition">Mawasiliano</a>
+            </div>
+            <a href="https://wa.me/255714292708" class="bg-green-600/10 text-green-500 border border-green-600/30 px-5 py-2 rounded-full text-[10px] font-black hover:bg-green-600 hover:text-white transition">CHAT NASG</a>
+        </div>
+    </nav>
+
+    <header id="home" class="min-h-screen flex items-center justify-center pt-32 pb-20 px-6 relative">
+        <div class="absolute top-40 left-10 w-72 h-72 bg-blue-600/10 blur-[120px] rounded-full"></div>
+        <div class="absolute bottom-20 right-10 w-72 h-72 bg-purple-600/10 blur-[120px] rounded-full"></div>
+
+        <div class="max-w-5xl mx-auto text-center space-y-12 animate__animated animate__fadeIn">
+            <div class="inline-flex items-center gap-2 bg-slate-900 border border-slate-800 px-4 py-2 rounded-full mb-4">
+                <span class="relative flex h-3 w-3">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-3 w-3 bg-blue-500"></span>
+                </span>
+                <span class="text-[10px] font-black uppercase tracking-widest text-slate-300 italic">2026 Technology Hub</span>
+            </div>
+
+            <h2 class="heading-font text-6xl md:text-9xl font-black leading-none italic tracking-tighter text-white">
+                ELIMU YA <br> <span class="text-blue-600">KIDIGITALI.</span>
+            </h2>
+            
+            <p class="text-slate-400 text-xl md:text-2xl max-w-3xl mx-auto leading-relaxed italic">
+                NasG Academy inakupa ufunguo wa ulimwengu wa IT. Anza safari yako ya kuwa mtaalamu leo.
+            </p>
+
+            <div class="flex flex-col items-center gap-6 pt-8">
+                <a href="lesson-1.html" class="btn-start px-12 py-6 rounded-[2.5rem] text-xl flex items-center gap-4">
+                    START LEARNING <i class="fas fa-chevron-right"></i>
+                </a>
+                <p class="text-[10px] font-bold text-slate-500 uppercase tracking-[0.4em]">Bofya hapa kuanza somo la kwanza</p>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-32 px-6 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20 items-center">
+            <div class="space-y-8 animate__animated animate__fadeInLeft">
+                <h3 class="heading-font text-5xl font-black italic tracking-tighter text-white">Kwanini <span class="text-blue-500">NasG?</span></h3>
+                <div class="space-y-6 text-lg leading-relaxed">
+                    <p>Ulimwengu unabadilika kwa kasi sana. Zamani IT ilikuwa ni kitu cha kigeni, lakini leo ni hitaji la lazima. NasG Academy imewekeza katika mbinu bora za ufundishaji zinazomfanya mwanafunzi kuelewa misingi ya kodi (code), mitandao (networking), na usalama wa data (cybersecurity).</p>
+                    <p>Mafunzo yetu yanalenga vitendo zaidi kuliko nadharia. Tunataka ukimaliza somo moja, uwe na uwezo wa kufanya kitu halisi kwenye kompyuta yako.</p>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="glass-card p-6 rounded-3xl">
+                        <div class="text-3xl font-black text-blue-500 mb-2">100%</div>
+                        <p class="text-xs font-bold uppercase">Vitendo (Practical)</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-3xl">
+                        <div class="text-3xl font-black text-blue-500 mb-2">LIVE</div>
+                        <p class="text-xs font-bold uppercase">Msaada wa Mwalimu</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative group">
+                <div class="absolute -inset-2 bg-blue-600 rounded-[3rem] blur opacity-10 group-hover:opacity-30 transition duration-1000"></div>
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800" class="relative rounded-[3rem] grayscale hover:grayscale-0 transition duration-700" alt="Work Station">
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="py-32 px-6 bg-slate-950/50">
+        <div class="max-w-7xl mx-auto space-y-20">
+            <div class="text-center">
+                <h3 class="heading-font text-4xl md:text-6xl font-black italic text-white uppercase tracking-tighter">Mtaala Wetu</h3>
+                <p class="mt-4 text-slate-500 font-medium">Fuata hatua hizi kuwa mtaalamu kamili wa IT.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="glass-card p-10 rounded-[3rem] border border-slate-800 hover:border-blue-500 transition-all group">
+                    <div class="w-14 h-14 bg-blue-600/10 rounded-2xl flex items-center justify-center text-blue-500 mb-8 group-hover:scale-110 transition">
+                        <i class="fas fa-microchip text-2xl"></i>
+                    </div>
+                    <h4 class="text-2xl font-black italic text-white mb-4">Module 01: Basics</h4>
+                    <p class="text-sm mb-10 leading-relaxed text-slate-500">Kuelewa muundo wa kompyuta, Binary, na jinsi hardware inavyofanya kazi.</p>
+                    <a href="lesson-1.html" class="flex items-center gap-3 font-black text-xs text-blue-500 uppercase tracking-widest hover:gap-6 transition-all">ANZA SASA <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="glass-card p-10 rounded-[3rem] border border-slate-800 hover:border-blue-500 transition-all group">
+                    <div class="w-14 h-14 bg-blue-600/10 rounded-2xl flex items-center justify-center text-blue-500 mb-8 group-hover:scale-110 transition">
+                        <i class="fas fa-code text-2xl"></i>
+                    </div>
+                    <h4 class="text-2xl font-black italic text-white mb-4">Module 02: Web Dev</h4>
+                    <p class="text-sm mb-10 leading-relaxed text-slate-500">Jinsi ya kuunda website za kisasa kwa kutumia HTML, CSS, na Tailwind.</p>
+                    <a href="lesson-2.html" class="flex items-center gap-3 font-black text-xs text-blue-500 uppercase tracking-widest hover:gap-6 transition-all">ANZA SASA <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="glass-card p-10 rounded-[3rem] border border-slate-800 hover:border-blue-500 transition-all group">
+                    <div class="w-14 h-14 bg-blue-600/10 rounded-2xl flex items-center justify-center text-blue-500 mb-8 group-hover:scale-110 transition">
+                        <i class="fas fa-shield-alt text-2xl"></i>
+                    </div>
+                    <h4 class="text-2xl font-black italic text-white mb-4">Module 03: Security</h4>
+                    <p class="text-sm mb-10 leading-relaxed text-slate-500">Kujifunza udukuzi wa kimaadili (Ethical Hacking) na kulinda mifumo.</p>
+                    <a href="lesson-3.html" class="flex items-center gap-3 font-black text-xs text-blue-500 uppercase tracking-widest hover:gap-6 transition-all">ANZA SASA <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20">
+            <div class="space-y-12">
+                <h3 class="heading-font text-5xl font-black italic text-white tracking-tighter leading-none">Wasiliana na <br> <span class="text-blue-500 text-glow">Mwalimu NasG.</span></h3>
+                <div class="space-y-8">
+                    <div class="flex items-center gap-6">
+                        <div class="w-14 h-14 bg-slate-900 rounded-2xl flex items-center justify-center text-blue-500 border border-slate-800"><i class="fab fa-whatsapp text-2xl"></i></div>
+                        <div>
+                            <p class="text-[10px] font-black uppercase text-slate-500">WhatsApp Me</p>
+                            <p class="font-bold text-white">+255 714 292 708</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-6">
+                        <div class="w-14 h-14 bg-slate-900 rounded-2xl flex items-center justify-center text-blue-500 border border-slate-800"><i class="fas fa-phone-alt text-xl"></i></div>
+                        <div>
+                            <p class="text-[10px] font-black uppercase text-slate-500">Call Now</p>
+                            <p class="font-bold text-white">+255 617 443 803</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="glass-card p-12 rounded-[4rem] border border-slate-800">
+                <form class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <input type="text" placeholder="Jina" class="w-full bg-slate-950 border border-slate-800 p-5 rounded-2xl outline-none focus:border-blue-500 transition">
+                        <input type="email" placeholder="Email" class="w-full bg-slate-950 border border-slate-800 p-5 rounded-2xl outline-none focus:border-blue-500 transition">
+                    </div>
+                    <textarea placeholder="Ujumbe Wako" rows="4" class="w-full bg-slate-950 border border-slate-800 p-5 rounded-2xl outline-none focus:border-blue-500 transition"></textarea>
+                    <button type="button" class="btn-start w-full py-5 rounded-2xl uppercase font-black tracking-widest">TUMA UJUMBE</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 text-center border-t border-slate-950">
+        <p class="text-slate-700 text-[10px] font-black uppercase tracking-[0.5em] italic">© 2026 NasG Academy | Start Your Journey Today.</p>
+    </footer>
+
+</body>
+</html>
